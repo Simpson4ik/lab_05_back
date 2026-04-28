@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-require_once 'Database.php';
+require_once '../Database.php';
 
 try {
     $pdo = Database::getConnection();
